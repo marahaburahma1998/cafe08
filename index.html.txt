@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>08 Cafe Menu</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Tahoma',sans-serif;
+  background:#120805;
+  color:#fff;
+  overflow-x:hidden;
+}
+section{min-height:100vh;padding:70px 7%;position:relative}
+.hero{
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at center,#ff7a18 0%,#2b0d03 45%,#050202 100%);
+  text-align:center;
+}
+.msg{
+  background:#fff;color:#111;
+  padding:22px 28px;border-radius:28px 28px 5px 28px;
+  font-size:34px;font-weight:bold;
+  box-shadow:0 20px 60px #0008;
+  animation:pop 1s ease;
+}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.logo{
+  position:absolute;top:30px;left:40px;
+  font-size:42px;font-weight:bold;color:#ff8a1c
+}
+.scroll{margin-top:35px;color:#ffd6aa;font-size:18px}
+
+.chapter{
+  display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+}
+.chapter h2{font-size:55px;color:#ff8a1c;margin-bottom:15px}
+.chapter p{font-size:20px;color:#ffd8bd;margin-bottom:30px;line-height:1.8}
+.table{
+  background:linear-gradient(145deg,#3b1608,#1b0904);
+  border-radius:35px;
+  padding:35px;
+  box-shadow:0 30px 80px #000;
+  border:1px solid #ff8a1c55;
+}
+.menu-item{
+  display:flex;justify-content:space-between;align-items:center;
+  background:#ffffff12;
+  margin:12px 0;
+  padding:18px 20px;
+  border-radius:18px;
+  transition:.3s;
+}
+.menu-item:hover{
+  transform:translateX(-8px) scale(1.02);
+  background:#ff8a1c33;
+}
+.price{color:#ffb36b;font-weight:bold}
+.visual{
+  height:430px;border-radius:40px;
+  background:radial-gradient(circle,#ff9b2f,#54200b 50%,#170704);
+  display:flex;align-items:center;justify-content:center;
+  font-size:130px;
+  box-shadow:0 30px 80px #000;
+  animation:float 4s ease-in-out infinite;
+}
+@keyframes float{50%{transform:translateY(-18px)}}
+
+.wall{
+  background:linear-gradient(180deg,#1a0903,#351306);
+}
+.wall h2{text-align:center;font-size:50px;color:#ff8a1c;margin-bottom:35px}
+.notes{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px
+}
+.note{
+  background:#fff;color:#1a0903;
+  padding:25px;border-radius:24px;
+  min-height:130px;
+  font-size:18px;line-height:1.6;
+  transform:rotate(-1deg);
+}
+.note:nth-child(even){transform:rotate(2deg);background:#ffe1c2}
+
+.nav{
+  position:fixed;bottom:22px;left:50%;transform:translateX(-50%);
+  background:#0009;backdrop-filter:blur(15px);
+  border:1px solid #ff8a1c66;
+  border-radius:40px;
+  padding:12px 18px;
+  display:flex;gap:12px;z-index:99;
+}
+.nav a{color:#fff;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:20px}
+.nav a:hover{background:#ff8a1c}
+
+.orange{
+  position:fixed;right:25px;bottom:25px;
+  font-size:45px;z-index:100;
+  animation:float 3s infinite;
+}
+
+@media(max-width:800px){
+  .chapter{grid-template-columns:1fr}
+  .chapter h2{font-size:38px}
+  .msg{font-size:26px}
+  .visual{height:260px;font-size:90px}
+  .nav{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo">08</div>
+<div class="orange">🍊</div>
+
+<div class="nav">
+  <a href="#morning">صباح 08</a>
+  <a href="#cold">استراحة 08</a>
+  <a href="#sweet">دلّع حالك</a>
+  <a href="#orange">الحديقة</a>
+  <a href="#wall">الحيط الحي</a>
+</div>
+
+<section class="hero">
+  <div>
+    <div class="msg">طمنوني كيف الوضع؟</div>
+    <div class="scroll">اسحب لتدخل تجربة 08 🍊</div>
+  </div>
+</section>
+
+<section id="morning" class="chapter">
+  <div>
+    <h2>صباح 08 ☀️</h2>
+    <p>طاولة صباحية، قهوة طالعة سخنة، وضوء برتقالي يدخل من الشباك.</p>
+    <div class="table">
+      <div class="menu-item"><span>اسبريسو</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>امريكانو</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>V60</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>قهوة تركي</span><span class="price">₪</span></div>
+    </div>
+  </div>
+  <div class="visual">☕</div>
+</section>
+
+<section id="cold" class="chapter">
+  <div class="visual">🧊</div>
+  <div>
+    <h2>استراحة 08 ❄️</h2>
+    <p>لما يكون الوضع بدو نفس بارد، آيس كوفي وبرتقالة بتغيّر المزاج.</p>
+    <div class="table">
+      <div class="menu-item"><span>آيس امريكانو</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>آيس لاتيه</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>آيس كراميل لاتيه</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>آيس موكا</span><span class="price">₪</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="sweet" class="chapter">
+  <div>
+    <h2>دلّع حالك 🍰</h2>
+    <p>الحلو مش بس طلب… الحلو سبب إنك تطمن عالصحبة.</p>
+    <div class="table">
+      <div class="menu-item"><span>وافل</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>كريب</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>براونيز</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>بان كيك</span><span class="price">₪</span></div>
+    </div>
+  </div>
+  <div class="visual">🍫</div>
+</section>
+
+<section id="orange" class="chapter">
+  <div class="visual">🍊</div>
+  <div>
+    <h2>الحديقة البرتقالية 🍊</h2>
+    <p>عصائر، سموذي، موهيتو… كأنك دخلت حديقة 08 السرية.</p>
+    <div class="table">
+      <div class="menu-item"><span>عصائر طبيعية</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>سموذي</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>موهيتو</span><span class="price">₪</span></div>
+      <div class="menu-item"><span>ميلك شيك</span><span class="price">₪</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="wall" class="wall">
+  <h2>Live Wall 💬</h2>
+  <div class="notes">
+    <div class="note">الوضع تمام لما القهوة من 08 ☕</div>
+    <div class="note">أحلى مكان للدراسة واللمة 🍊</div>
+    <div class="note">طمنوني كيف الوضع؟ الوضع نار 🔥</div>
+    <div class="note">جربت الآيس لاتيه… رهيب!</div>
+    <div class="note">موعدنا اليومي هون 🧡</div>
+    <div class="note">القعدة بتفتح النفس.</div>
+  </div>
+</section>
+
+</body>
+</html>
